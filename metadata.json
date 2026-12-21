@@ -1,0 +1,8 @@
+{
+  "name": "UniSathi - Nepali Student Education Platform for India",
+  "description": "Discover Indian universities, compare courses and fees, explore scholarships, match via UniMatch, and connect with Nepali seniors studying in India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

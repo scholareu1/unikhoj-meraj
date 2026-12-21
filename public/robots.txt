@@ -1,0 +1,100 @@
+User-agent: *
+Allow: /
+Allow: /universities
+Allow: /university/
+Allow: /scholarships
+Allow: /scholarship/
+Allow: /compare
+Allow: /unimatch
+Allow: /connect
+Allow: /admission
+Allow: /about
+Allow: /llms.txt
+Allow: /sitemap.xml
+Disallow: /account
+Disallow: /account/
+Disallow: /dashboard
+Disallow: /dashboard/
+Disallow: /admin
+Disallow: /admin/
+Disallow: /api/
+
+# Major Search Engines
+User-agent: Googlebot
+Allow: /
+Disallow: /admin
+Disallow: /api/
+Disallow: /account
+
+User-agent: Bingbot
+Allow: /
+Disallow: /admin
+Disallow: /api/
+Disallow: /account
+
+# AI & Generative Answer Engine Crawlers (ChatGPT, Perplexity, Claude, Gemini, Apple)
+User-agent: GPTBot
+Allow: /
+Allow: /llms.txt
+Disallow: /admin
+Disallow: /api/
+Disallow: /account
+
+User-agent: OAI-SearchBot
+Allow: /
+Allow: /llms.txt
+Disallow: /admin
+Disallow: /api/
+Disallow: /account
+
+User-agent: ChatGPT-User
+Allow: /
+Allow: /llms.txt
+Disallow: /admin
+Disallow: /api/
+Disallow: /account
+
+User-agent: ClaudeBot
+Allow: /
+Allow: /llms.txt
+Disallow: /admin
+Disallow: /api/
+Disallow: /account
+
+User-agent: anthropic-ai
+Allow: /
+Allow: /llms.txt
+Disallow: /admin
+Disallow: /api/
+Disallow: /account
+
+User-agent: PerplexityBot
+Allow: /
+Allow: /llms.txt
+Disallow: /admin
+Disallow: /api/
+Disallow: /account
+
+User-agent: Google-Extended
+Allow: /
+Allow: /llms.txt
+Disallow: /admin
+Disallow: /api/
+Disallow: /account
+
+User-agent: Applebot-Extended
+Allow: /
+Allow: /llms.txt
+Disallow: /admin
+Disallow: /api/
+Disallow: /account
+
+User-agent: CCBot
+Allow: /
+Allow: /llms.txt
+Disallow: /admin
+Disallow: /api/
+Disallow: /account
+
+Host: https://unikhoj.com
+Sitemap: https://unikhoj.com/sitemap.xml
